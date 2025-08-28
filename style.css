@@ -1,0 +1,58 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  display: flex;
+  background-color: white;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+.main{ 
+  width: 350px;
+  border-radius: 8px;
+  background-color: white;
+  box-shadow: 4px 4px 20px;
+  padding: 16px;
+}
+
+.input{
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.pic{
+  width: 35px;
+  height: 35px;
+  margin-right: 10px;
+}
+
+.box{
+  flex: 1;
+  padding: 10px 15px;
+  background-color:lightgray ;
+  border-radius: 10px;
+  border: none;
+}
+.section{
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid lightgray;
+}
+
+.option{
+  padding-top: 10px;
+  color: blueviolet;
+  display: inline-flex;
+  padding-left: 13px;
+}
+a{
+  margin-right: 35px;
+  padding-top: 8px;
+  
+}
+
